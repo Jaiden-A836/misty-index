@@ -1,0 +1,28 @@
+[package]
+name = "misty-index"
+version = "0.1.0"
+edition = "2021"
+description = "Misty Index is a workflow helper built in Rust that keeps a list of Note Vault in a Tab-Separated Store file and finds them with Priority Sorter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+license = "MIT"
+readme = "README.md"
+
+[lib]
+name = "misty_index"
+path = "src/lib.rs"
+
+[[bin]]
+name = "misty-index"
+path = "src/main.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
+
+[profile.dev]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

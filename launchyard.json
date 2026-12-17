@@ -1,0 +1,84 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Misty Index",
+    "slug": "misty-index",
+    "genre": "workflow",
+    "seed": 678784758,
+    "os_target": "macos",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "domain": {
+        "slot": "domain",
+        "id": "note_vault",
+        "name": "Note Vault",
+        "desc": "Tagged quick-capture notes"
+      },
+      "query": {
+        "slot": "query",
+        "id": "priority_sort",
+        "name": "Priority Sorter",
+        "desc": "Rank entries by urgency or count"
+      },
+      "storage": {
+        "slot": "storage",
+        "id": "tsv_store",
+        "name": "Tab-Separated Store",
+        "desc": "Compact spreadsheet-friendly local file",
+        "extra": {
+          "file": "items.tsv"
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "serif",
+        "name": "Editorial",
+        "desc": "Book-like serif type and calm spacing",
+        "extra": {
+          "font": "Georgia, \"Times New Roman\", serif",
+          "pad": "18px",
+          "radius": "8px",
+          "weight": "600"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "forest_calm",
+        "name": "Forest Calm",
+        "desc": "Mint on deep forest green",
+        "extra": {
+          "accent": "#34D399",
+          "bg": "#052E22",
+          "danger": "#FB7185",
+          "text": "#D1FAE5"
+        }
+      }
+    },
+    "params": {
+      "hue_shift": 19,
+      "list_limit": 35,
+      "tag_max": 17,
+      "title_max": 108,
+      "tone_shift": -3
+    },
+    "description": "Misty Index is a workflow helper built in Rust that keeps a list of Note Vault in a Tab-Separated Store file and finds them with Priority Sorter. It opens in a browser window, also works from the terminal, has no dependencies and is covered by tests."
+  },
+  "fingerprint": "423c3c02b6f8636b5a0ce955becfea1d33aa9f4338a95c061c5b2ad6b5929501",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/main.rs",
+    "tests/cli.rs",
+    "README.md",
+    ".gitignore",
+    "src/gui.rs",
+    "src/app.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
